@@ -1,0 +1,7 @@
+# Only release documentation belongs in Git. Attach APKs to GitHub Releases.
+*
+!/.gitignore
+!/README.md
+!/README.ru.md
+!/CHANGELOG.md
+!/SHA256SUMS.txt

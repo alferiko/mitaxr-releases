@@ -5,3 +5,9 @@
 !/README.ru.md
 !/CHANGELOG.md
 !/SHA256SUMS.txt
+!/docs/
+!/docs/.nojekyll
+!/docs/index.html
+!/docs/ru.html
+!/docs/images/
+!/docs/images/mitavr.png

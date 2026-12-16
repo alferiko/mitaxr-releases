@@ -2,19 +2,32 @@
   <img src="docs/images/mitavr.png" width="264" height="264" alt="Mita wearing a VR headset, the MitaXR icon">
 </p>
 
-<h1 align="center">MitaXR · 0.6.2</h1>
+<h1 align="center">MitaXR · 0.6.3</h1>
 
 <p align="center">
   <a href="README.ru.md">Русский</a> · <strong>English</strong> ·
-  <a href="https://github.com/alferiko/mitaxr-releases/releases/download/v0.6.2/MitaXR-0.6.2.apk"><strong>Download APK</strong></a> ·
+  <a href="https://github.com/alferiko/mitaxr-releases/releases/download/v0.6.3/MitaXR-0.6.3.apk"><strong>Download APK</strong></a> ·
   <a href="#mitaxr-cache-builder">Cache Builder</a> ·
   <a href="https://github.com/alferiko/mitaxr-releases/releases">Releases</a> ·
   <a href="SHA256SUMS.txt">SHA-256</a>
 </p>
 
-**MitaXR** is an unofficial standalone VR port of [MiSide](https://store.steampowered.com/app/2527500/MiSide/) for Meta Quest. The game runs on the headset without a gaming PC.
+**MitaXR** is an unofficial standalone VR port of [MiSide](https://store.steampowered.com/app/2527500/MiSide/). The game runs on the headset without a gaming PC. You need to own MiSide on Steam.
 
-**0.6.2 is the first public release.** It includes automatic APK downloads, 34 launcher languages and a controller guide that reflects your selected controls. The port is still in development. Testing has focused on Meta Quest 3 with Touch controllers.
+## Headsets and the universal OpenXR profile
+
+In [version 0.6.3](https://github.com/alferiko/mitaxr-releases/releases/tag/v0.6.3), the new profile uses the headset’s eye positions and fields of view. MitaXR renders menus and loading screens separately for each eye and keeps Multiview during gameplay.
+
+| Headset | What changed |
+|---|---|
+| Meta Quest 2, Quest Pro and Quest 3S | Universal OpenXR profile with existing AppSW preferences preserved. |
+| Valve Steam Frame via Lepton | Universal profile, Frame button bindings and adjusted loading panel distances. |
+| PICO 4 and other standalone OpenXR headsets | Automatic selection of the generic profile. APK launch and button support depend on the OpenXR runtime. |
+| Meta Quest 3 | Existing projection and built-in Touch models preserved. |
+
+Desktop tests cover profile selection for Quest 2, Quest Pro, Quest 3S and PICO 4. These headsets still need on-device verification. Restart MitaXR after changing the headset’s IPD.
+
+Where OpenXR supplies compatible controller models, MitaXR keeps the button markings and applies MiSide colors to the shells. Built-in Touch models serve as a fallback.
 
 ## In Mita’s room
 
@@ -24,7 +37,7 @@ Hold both thumbsticks down for about a second without tilting them to calibrate 
 
 ## Installation
 
-1. Download [MitaXR-0.6.2.apk](https://github.com/alferiko/mitaxr-releases/releases/download/v0.6.2/MitaXR-0.6.2.apk) and install it on the headset. If you have an earlier MitaXR build, install over it. With ADB, use `adb install -r MitaXR-0.6.2.apk`.
+1. Download [MitaXR-0.6.3.apk](https://github.com/alferiko/mitaxr-releases/releases/download/v0.6.3/MitaXR-0.6.3.apk) and install it on your Quest. If you have an earlier MitaXR build, install over it. With ADB, use `adb install -r MitaXR-0.6.3.apk`.
 2. To download on Quest, open MitaXR, allow file access and sign in to the Steam account that owns **MiSide**. If you already have the game on a PC, you can [prepare the files offline](#mitaxr-cache-builder) instead.
 3. Allow file access and wait for the launcher to prepare the files. Choose **Play MitaXR**.
 
@@ -41,9 +54,11 @@ This optional tool builds a Quest cache from your own Steam installation of MiSi
 
 ## Releases and updates
 
-Install 0.6.2 manually once. The launcher then checks for new releases when opened, at most once every six hours. **Automatic downloads are on by default.** Choose **Install update** and confirm in the headset’s system installer. If prompted, allow MitaXR to install apps.
+**You can update directly from 0.6.2 in the launcher.** The launcher checks for new releases when opened, at most once every six hours. Automatic downloads are on by default. Choose **Install update** and confirm in the headset’s system installer. If prompted, allow MitaXR to install apps. Your current cache works with 0.6.3.
 
 Open **About** or select the version number to check manually or turn automatic downloads off. The launcher checks the APK size, SHA-256, package name, version and signing certificate before installation.
+
+**Steam Frame.** If you already have Lepton configured for MitaXR, end the session and replace `~/Applications/MitaXR/apk/base.apk` with the new APK. An installation inside a session is temporary. Data in a provisioned folder with the `.mitaxr-frame` marker persists across sessions.
 
 This repository hosts the APK, Cache Builder and documentation. Application source code and MiSide game files are excluded.
 

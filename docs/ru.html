@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MitaXR 0.6.2 — MiSide в VR для Meta Quest</title>
-  <meta name="description" content="Скачать MitaXR 0.6.2 для Meta Quest. Неофициальный автономный VR-порт MiSide с управлением Touch и автообновлением. Для запуска нужна MiSide в Steam.">
-  <meta name="keywords" content="MitaXR, MiSide, Мита, автономный VR, скачать APK, обновления, Meta Quest 3, OpenXR, Steam, Android, Touch, AppSW">
+  <title>MitaXR 0.6.3 — MiSide в VR для Meta Quest и Steam Frame</title>
+  <meta name="description" content="Скачать MitaXR 0.6.3 с универсальным профилем OpenXR. Неофициальный VR-порт MiSide для Meta Quest и Steam Frame через Lepton. Нужна MiSide в Steam.">
+  <meta name="keywords" content="MitaXR, MiSide, Мита, автономный VR, скачать APK, обновления, Meta Quest 2, Quest Pro, Quest 3, Quest 3S, Steam Frame, Lepton, OpenXR, Steam, Android, Touch, AppSW">
   <meta name="author" content="alferiko">
   <meta name="application-name" content="MitaXR">
   <meta name="theme-color" content="#fff5f9">
@@ -19,8 +19,8 @@
   <link rel="apple-touch-icon" href="images/mitavr.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MitaXR">
-  <meta property="og:title" content="MitaXR 0.6.2 — MiSide в VR для Meta Quest">
-  <meta property="og:description" content="Скачать MitaXR 0.6.2 для Meta Quest. Неофициальный автономный VR-порт MiSide с управлением Touch и автообновлением. Для запуска нужна MiSide в Steam.">
+  <meta property="og:title" content="MitaXR 0.6.3 — MiSide в VR для Meta Quest и Steam Frame">
+  <meta property="og:description" content="Скачать MitaXR 0.6.3 с универсальным профилем OpenXR. Неофициальный VR-порт MiSide для Meta Quest и Steam Frame через Lepton. Нужна MiSide в Steam.">
   <meta property="og:url" content="https://alferiko.github.io/mitaxr-releases/ru.html">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:locale:alternate" content="en_US">
@@ -31,11 +31,11 @@
   <meta property="og:image:height" content="1254">
   <meta property="og:image:alt" content="Значок MitaXR — Мита в VR-шлеме">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="MitaXR 0.6.2 — MiSide в VR для Meta Quest">
-  <meta name="twitter:description" content="Скачать MitaXR 0.6.2 для Meta Quest. Неофициальный автономный VR-порт MiSide с управлением Touch и автообновлением. Для запуска нужна MiSide в Steam.">
+  <meta name="twitter:title" content="MitaXR 0.6.3 — MiSide в VR для Meta Quest и Steam Frame">
+  <meta name="twitter:description" content="Скачать MitaXR 0.6.3 с универсальным профилем OpenXR. Неофициальный VR-порт MiSide для Meta Quest и Steam Frame через Lepton. Нужна MiSide в Steam.">
   <meta name="twitter:image" content="https://alferiko.github.io/mitaxr-releases/images/mitavr.png">
   <meta name="twitter:image:alt" content="Значок MitaXR — Мита в VR-шлеме">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MitaXR","url":"https://alferiko.github.io/mitaxr-releases/ru.html","image":"https://alferiko.github.io/mitaxr-releases/images/mitavr.png","description":"Скачать MitaXR 0.6.2 для Meta Quest. Неофициальный автономный VR-порт MiSide с управлением Touch и автообновлением. Для запуска нужна MiSide в Steam.","softwareVersion":"0.6.2","applicationCategory":"GameApplication","operatingSystem":"Android (Meta Quest)","processorRequirements":"ARM64","inLanguage":"ru","softwareRequirements":"MiSide в Steam","downloadUrl":"https://github.com/alferiko/mitaxr-releases/releases/download/v0.6.2/MitaXR-0.6.2.apk","fileFormat":"application/vnd.android.package-archive","fileSize":"176918427 bytes","releaseNotes":"https://github.com/alferiko/mitaxr-releases/releases/tag/v0.6.2","author":{"@type":"Person","name":"alferiko","url":"https://github.com/alferiko"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MitaXR","url":"https://alferiko.github.io/mitaxr-releases/ru.html","image":"https://alferiko.github.io/mitaxr-releases/images/mitavr.png","description":"Скачать MitaXR 0.6.3 с универсальным профилем OpenXR. Неофициальный VR-порт MiSide для Meta Quest и Steam Frame через Lepton. Нужна MiSide в Steam.","softwareVersion":"0.6.3","applicationCategory":"GameApplication","operatingSystem":"Android (Meta Quest, Steam Frame через Lepton)","processorRequirements":"ARM64","inLanguage":"ru","softwareRequirements":"MiSide в Steam","downloadUrl":"https://github.com/alferiko/mitaxr-releases/releases/download/v0.6.3/MitaXR-0.6.3.apk","fileFormat":"application/vnd.android.package-archive","fileSize":"176979867 bytes","releaseNotes":"https://github.com/alferiko/mitaxr-releases/releases/tag/v0.6.3","author":{"@type":"Person","name":"alferiko","url":"https://github.com/alferiko"}}</script>
   <style>
     *{box-sizing:border-box}
     body{margin:0;color:#361d46;font:17px/1.6 system-ui,sans-serif;background:linear-gradient(180deg,#fff5f9,#fffafd 78%)}
@@ -60,8 +60,11 @@
     .details{display:grid;grid-template-columns:1fr 1fr;gap:6%;padding:38px 0 22px;border-block:1px solid #edcede}
     h2{margin:0 0 10px;font-size:21px}
     .details p,footer{font-size:15px;color:#6b526e}
-    #cache-builder{padding:32px 0;border-bottom:1px solid #edcede}
-    #cache-builder p{max-width:72ch;font-size:16px;color:#6b526e}
+    #headsets,#cache-builder{padding:32px 0}
+    #headsets{border-top:1px solid #edcede}
+    #headsets p{margin-bottom:0}
+    #cache-builder{border-bottom:1px solid #edcede}
+    #headsets p,#cache-builder p{max-width:72ch;font-size:16px;color:#6b526e}
     #cache-builder .links{justify-content:flex-start;gap:14px}
     #cache-builder .download{padding:10px 18px}
     @media(max-width:720px){.hero,.details{display:flex;flex-direction:column;gap:10px}.hero{text-align:center;padding-top:0}.hero img{width:min(60vw,250px)}.links{justify-content:center}.details p{max-width:none}nav{gap:12px}header{font-size:14px}}
@@ -76,15 +79,19 @@
   <section class="hero">
     <img src="images/mitavr.png" alt="Значок MitaXR — Мита в VR-шлеме" width="1254" height="1254">
     <div class="copy">
-      <div class="platform">Meta Quest &nbsp; / &nbsp; v0.6.2</div>
+      <div class="platform">OpenXR &nbsp; / &nbsp; v0.6.3</div>
       <h1>Mita<span>XR</span></h1>
       <p>Загляните в комнату Миты в VR. Игра работает прямо на шлеме без подключения к ПК. Понадобится ваша копия <a href="https://store.steampowered.com/app/2527500/MiSide/">MiSide в Steam</a>.</p>
-      <div class="links"><a class="download" href="https://github.com/alferiko/mitaxr-releases/releases/download/v0.6.2/MitaXR-0.6.2.apk">↓ &nbsp;Скачать APK · 177 МБ</a><a href="https://github.com/alferiko/mitaxr-releases/releases/tag/v0.6.2">Об этом выпуске</a></div>
+      <div class="links"><a class="download" href="https://github.com/alferiko/mitaxr-releases/releases/download/v0.6.3/MitaXR-0.6.3.apk">↓ &nbsp;Скачать APK · 177 МБ</a><a href="https://github.com/alferiko/mitaxr-releases/releases/tag/v0.6.3">Об этом выпуске</a></div>
     </div>
+  </section>
+  <section id="headsets">
+    <h2>Универсальный профиль OpenXR</h2>
+    <p>На <strong>Meta Quest 2, Quest Pro, Quest 3S и Steam Frame через Lepton</strong> новый профиль учитывает положение глаз и поле зрения шлема. У Quest 3 осталась прежняя проекция. На PICO 4 тоже включается универсальный профиль. <a href="https://github.com/alferiko/mitaxr-releases/blob/main/README.ru.md#шлемы-и-универсальный-профиль-openxr">Какие шлемы ещё требуют проверки</a>.</p>
   </section>
   <div class="details">
     <section>
-      <h2>Первый запуск</h2>
+      <h2>Первый запуск на Quest</h2>
       <p>Установите APK и разрешите доступ к файлам. Войдите в Steam на шлеме или <a href="#cache-builder">перенесите кеш с ПК</a>. После подготовки ресурсов нажмите «Играть в MitaXR».</p>
     </section>
     <section>

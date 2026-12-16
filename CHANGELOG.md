@@ -1,3 +1,37 @@
+## MitaXR 0.6.3 · Русский
+
+**Универсальный профиль OpenXR** добавлен для **Meta Quest 2, Meta Quest Pro, Meta Quest 3S** и **Valve Steam Frame через Lepton**. На других автономных шлемах OpenXR, включая **PICO 4**, приложение выбирает тот же профиль автоматически. На **Meta Quest 3** сохранены прежняя проекция и встроенные модели Touch.
+
+- В меню и на экранах загрузки новый профиль рисует отдельное изображение для каждого глаза. В игре Multiview учитывает положение глаз и поле зрения конкретного шлема.
+- Если OpenXR предоставляет совместимые модели контроллеров, MitaXR показывает их в цветах MiSide с родной разметкой кнопок. В остальных случаях используются встроенные модели Touch.
+- Для Steam Frame добавлены привязки кнопок, скорректировано расстояние до загрузочных панелей и предусмотрено хранение данных между сеансами Lepton.
+
+**Совместимость.** На ПК проверены выбор профиля и расчёты стереопроекции. Для Quest 2, Quest Pro, Quest 3S и PICO 4 ещё нужна проверка на самих шлемах. На других устройствах запуск APK и работа кнопок зависят от реализации OpenXR. После изменения межзрачкового расстояния перезапустите MitaXR.
+
+**Обновление с 0.6.2.** Откройте «О программе» → «Проверить обновления» или установите `MitaXR-0.6.3.apk` поверх текущей версии. Пересобирать кеш для этого выпуска не требуется. На Steam Frame с подготовленным окружением Lepton обновите постоянный `base.apk` после завершения сеанса.
+
+[Инструкция на русском](https://github.com/alferiko/mitaxr-releases/blob/main/README.ru.md) · [Скачать APK](https://github.com/alferiko/mitaxr-releases/releases/download/v0.6.3/MitaXR-0.6.3.apk)
+
+---
+
+## MitaXR 0.6.3 · English
+
+The **universal OpenXR profile** now covers **Meta Quest 2, Meta Quest Pro, Meta Quest 3S** and **Valve Steam Frame via Lepton**. Other standalone OpenXR headsets, including **PICO 4**, select the same profile automatically. **Meta Quest 3** retains its existing projection and built-in Touch models.
+
+- The new profile renders menus and loading screens separately for each eye. During gameplay, Multiview uses the headset’s eye positions and fields of view.
+- When OpenXR provides compatible controller models, MitaXR applies the MiSide color palette and keeps the original button markings. Built-in Touch models serve as a fallback.
+- Steam Frame gains controller bindings, adjusted loading panel distances and support for persistent storage across Lepton sessions.
+
+**Compatibility.** Desktop tests cover profile selection and stereo projection. Quest 2, Quest Pro, Quest 3S and PICO 4 still need on-device verification. APK launch and button support on other headsets depend on the OpenXR runtime. Restart MitaXR after adjusting your headset’s IPD.
+
+**Updating from 0.6.2.** Open **About → Check for updates** or install `MitaXR-0.6.3.apk` over your existing version. You can keep your current cache. On Steam Frame with a configured Lepton environment, end the session before replacing the persistent `base.apk`.
+
+[English instructions](https://github.com/alferiko/mitaxr-releases/blob/main/README.md) · [Download APK](https://github.com/alferiko/mitaxr-releases/releases/download/v0.6.3/MitaXR-0.6.3.apk)
+
+**SHA-256** `a595bca25873c7601dfcb4c8f07016188520892def84cd03b35d6107bccd0aa1`
+
+---
+
 ## MitaXR 0.6.2 · Русский
 
 Первый публичный выпуск автономного VR-порта [MiSide](https://store.steampowered.com/app/2527500/MiSide/) для Meta Quest. Основное устройство для тестов — Quest 3 с контроллерами Touch. Проект продолжает развиваться.

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MitaXR 0.6.3 — MiSide in VR for Meta Quest and Steam Frame</title>
-  <meta name="description" content="Download MitaXR 0.6.3, an unofficial MiSide VR port for Meta Quest and Steam Frame via Lepton. Includes a universal OpenXR profile. Requires MiSide on Steam.">
+  <title>MitaXR 0.6.4 — MiSide in VR for Meta Quest and Steam Frame</title>
+  <meta name="description" content="Download MitaXR 0.6.4 for Meta Quest and Steam Frame via Lepton. This MiSide VR update adds more objects to grab and cloth physics. Requires MiSide on Steam.">
   <meta name="keywords" content="MitaXR, MiSide, standalone VR, APK download, updates, Meta Quest 2, Quest Pro, Quest 3, Quest 3S, Steam Frame, Lepton, OpenXR, Steam, Android, Touch, AppSW">
   <meta name="author" content="alferiko">
   <meta name="application-name" content="MitaXR">
@@ -19,8 +19,8 @@
   <link rel="apple-touch-icon" href="images/mitavr.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MitaXR">
-  <meta property="og:title" content="MitaXR 0.6.3 — MiSide in VR for Meta Quest and Steam Frame">
-  <meta property="og:description" content="Download MitaXR 0.6.3, an unofficial MiSide VR port for Meta Quest and Steam Frame via Lepton. Includes a universal OpenXR profile. Requires MiSide on Steam.">
+  <meta property="og:title" content="MitaXR 0.6.4 — MiSide in VR for Meta Quest and Steam Frame">
+  <meta property="og:description" content="Download MitaXR 0.6.4 for Meta Quest and Steam Frame via Lepton. This MiSide VR update adds more objects to grab and cloth physics. Requires MiSide on Steam.">
   <meta property="og:url" content="https://alferiko.github.io/mitaxr-releases/">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
@@ -31,11 +31,11 @@
   <meta property="og:image:height" content="1254">
   <meta property="og:image:alt" content="MitaXR icon showing Mita wearing a VR headset">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="MitaXR 0.6.3 — MiSide in VR for Meta Quest and Steam Frame">
-  <meta name="twitter:description" content="Download MitaXR 0.6.3, an unofficial MiSide VR port for Meta Quest and Steam Frame via Lepton. Includes a universal OpenXR profile. Requires MiSide on Steam.">
+  <meta name="twitter:title" content="MitaXR 0.6.4 — MiSide in VR for Meta Quest and Steam Frame">
+  <meta name="twitter:description" content="Download MitaXR 0.6.4 for Meta Quest and Steam Frame via Lepton. This MiSide VR update adds more objects to grab and cloth physics. Requires MiSide on Steam.">
   <meta name="twitter:image" content="https://alferiko.github.io/mitaxr-releases/images/mitavr.png">
   <meta name="twitter:image:alt" content="MitaXR icon showing Mita wearing a VR headset">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MitaXR","url":"https://alferiko.github.io/mitaxr-releases/","image":"https://alferiko.github.io/mitaxr-releases/images/mitavr.png","description":"Download MitaXR 0.6.3, an unofficial MiSide VR port for Meta Quest and Steam Frame via Lepton. Includes a universal OpenXR profile. Requires MiSide on Steam.","softwareVersion":"0.6.3","applicationCategory":"GameApplication","operatingSystem":"Android (Meta Quest, Steam Frame via Lepton)","processorRequirements":"ARM64","inLanguage":"en","softwareRequirements":"MiSide on Steam","downloadUrl":"https://github.com/alferiko/mitaxr-releases/releases/download/v0.6.3/MitaXR-0.6.3.apk","fileFormat":"application/vnd.android.package-archive","fileSize":"176979867 bytes","releaseNotes":"https://github.com/alferiko/mitaxr-releases/releases/tag/v0.6.3","author":{"@type":"Person","name":"alferiko","url":"https://github.com/alferiko"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MitaXR","url":"https://alferiko.github.io/mitaxr-releases/","image":"https://alferiko.github.io/mitaxr-releases/images/mitavr.png","description":"Download MitaXR 0.6.4 for Meta Quest and Steam Frame via Lepton. This MiSide VR update adds more objects to grab and cloth physics. Requires MiSide on Steam.","softwareVersion":"0.6.4","applicationCategory":"GameApplication","operatingSystem":"Android (Meta Quest, Steam Frame via Lepton)","processorRequirements":"ARM64","inLanguage":"en","softwareRequirements":"MiSide on Steam","downloadUrl":"https://github.com/alferiko/mitaxr-releases/releases/download/v0.6.4/MitaXR-0.6.4.apk","fileFormat":"application/vnd.android.package-archive","fileSize":"177057691 bytes","releaseNotes":"https://github.com/alferiko/mitaxr-releases/releases/tag/v0.6.4","author":{"@type":"Person","name":"alferiko","url":"https://github.com/alferiko"}}</script>
   <style>
     *{box-sizing:border-box}
     body{margin:0;color:#361d46;font:17px/1.6 system-ui,sans-serif;background:linear-gradient(180deg,#fff5f9,#fffafd 78%)}
@@ -60,11 +60,11 @@
     .details{display:grid;grid-template-columns:1fr 1fr;gap:6%;padding:38px 0 22px;border-block:1px solid #edcede}
     h2{margin:0 0 10px;font-size:21px}
     .details p,footer{font-size:15px;color:#6b526e}
-    #headsets,#cache-builder{padding:32px 0}
-    #headsets{border-top:1px solid #edcede}
-    #headsets p{margin-bottom:0}
+    #changes,#headsets,#cache-builder{padding:32px 0}
+    #changes,#headsets{border-top:1px solid #edcede}
+    #changes p,#headsets p{margin-bottom:0}
     #cache-builder{border-bottom:1px solid #edcede}
-    #headsets p,#cache-builder p{max-width:72ch;font-size:16px;color:#6b526e}
+    #changes p,#headsets p,#cache-builder p{max-width:72ch;font-size:16px;color:#6b526e}
     #cache-builder .links{justify-content:flex-start;gap:14px}
     #cache-builder .download{padding:10px 18px}
     @media(max-width:720px){.hero,.details{display:flex;flex-direction:column;gap:10px}.hero{text-align:center;padding-top:0}.hero img{width:min(60vw,250px)}.links{justify-content:center}.details p{max-width:none}nav{gap:12px}header{font-size:14px}}
@@ -79,15 +79,19 @@
   <section class="hero">
     <img src="images/mitavr.png" alt="MitaXR icon showing Mita wearing a VR headset" width="1254" height="1254">
     <div class="copy">
-      <div class="platform">OpenXR &nbsp; / &nbsp; v0.6.3</div>
+      <div class="platform">OpenXR &nbsp; / &nbsp; v0.6.4</div>
       <h1>Mita<span>XR</span></h1>
       <p>Step into Mita’s room in VR. The game runs directly on your headset without a gaming PC. You’ll need your own copy of <a href="https://store.steampowered.com/app/2527500/MiSide/">MiSide on Steam</a>.</p>
-      <div class="links"><a class="download" href="https://github.com/alferiko/mitaxr-releases/releases/download/v0.6.3/MitaXR-0.6.3.apk">↓ &nbsp;Download APK · 177 MB</a><a href="https://github.com/alferiko/mitaxr-releases/releases/tag/v0.6.3">Release notes</a></div>
+      <div class="links"><a class="download" href="https://github.com/alferiko/mitaxr-releases/releases/download/v0.6.4/MitaXR-0.6.4.apk">↓ &nbsp;Download APK · 177 MB</a><a href="https://github.com/alferiko/mitaxr-releases/releases/tag/v0.6.4">Release notes</a></div>
     </div>
+  </section>
+  <section id="changes">
+    <h2>What’s new in 0.6.4</h2>
+    <p>Pull a can out of a stack, lift a T-shirt by one corner or open a basement cabinet by hand. This release also fixes the collar blocking your view while walking and a black screen when switching FFR with MSAA on Steam Frame.</p>
   </section>
   <section id="headsets">
     <h2>Universal OpenXR profile</h2>
-    <p>The new profile uses the headset’s eye positions and fields of view. It applies to <strong>Meta Quest 2, Quest Pro, Quest 3S and Steam Frame via Lepton</strong>. Quest 3 keeps its current projection. The new profile also activates on PICO 4. <a href="https://github.com/alferiko/mitaxr-releases/blob/main/README.md#headsets-and-the-universal-openxr-profile">See which headsets still need on-device testing</a>.</p>
+    <p>The profile uses the headset’s eye positions and fields of view. It applies to <strong>Meta Quest 2, Quest Pro, Quest 3S and Steam Frame via Lepton</strong>. Quest 3 keeps its current projection. The profile also activates on PICO 4. <a href="https://github.com/alferiko/mitaxr-releases/blob/main/README.md#headsets-and-the-universal-openxr-profile">See which headsets still need on-device testing</a>.</p>
   </section>
   <div class="details">
     <section>

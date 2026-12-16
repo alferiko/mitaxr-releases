@@ -1,3 +1,39 @@
+## MitaXR 0.6.4 · Русский
+
+### Предметы, ткань и исправления для Steam Frame
+
+- **Предметы.** Теперь можно брать и бросать больше вещей, в том числе книги, кружки и геймпады. Захват учитывает форму предмета, а бросок — скорость и вращение руки. Если вытянуть нижнюю банку из стопки, верхняя упадёт.
+- **Окружение.** В подвале можно открывать и закрывать дверцы шкафов рукой. У ряда предметов исправлены невидимые снизу поверхности.
+- **Ткань.** Одежду и тряпки можно поднимать за край. Ткань свисает и соскальзывает с опоры, а бельё из корзины можно доставать по одной вещи.
+- **Вид от первого лица.** Исправлена ситуация, когда при ходьбе и взгляде вниз шею и воротник персонажа было видно перед глазами.
+- **Steam Frame.** Исправлен чёрный экран при переключении фиксированного фовеального рендеринга (FFR) со сглаживанием MSAA. При запуске игры Multiview теперь ждёт калибровки обоих глаз.
+- **OpenXR.** Если система отклонит слой изображения, MitaXR сможет пропустить проблемный кадр и продолжить отрисовку.
+
+**Обновление с 0.6.3.** На Quest откройте «О программе» → «Проверить обновления» или установите `MitaXR-0.6.4.apk` поверх текущей версии. Пересобирать кеш не нужно. На Steam Frame с настроенным Lepton завершите сеанс и замените `~/Applications/MitaXR/apk/base.apk` новым APK.
+
+[Инструкция на русском](https://github.com/alferiko/mitaxr-releases/blob/main/README.ru.md) · [Скачать APK](https://github.com/alferiko/mitaxr-releases/releases/download/v0.6.4/MitaXR-0.6.4.apk)
+
+---
+
+## MitaXR 0.6.4 · English
+
+### Object interactions, cloth physics and Steam Frame fixes
+
+- **Grabbing and throwing.** You can pick up and throw more objects, including books, mugs and gamepads. Grips follow the shape of the object. Throws carry the speed and spin of your hand. Pull the bottom can out of a stack and the one above it falls.
+- **Environment.** You can open and close basement cabinet doors by hand. Several objects now have visible undersides when you turn them over.
+- **Cloth.** Pick up clothes and rags by a corner, watch fabric drape and slide off its support, or take laundry out of the basket one piece at a time.
+- **First-person view.** Fixed an issue where the character’s neck and collar could block your view when looking down while walking.
+- **Steam Frame.** Fixed a black screen when toggling fixed foveated rendering (FFR) with MSAA enabled. Multiview now waits for both eyes to be calibrated before starting.
+- **OpenXR.** When the runtime rejects a composition layer, MitaXR can skip the affected frame and continue rendering.
+
+**Updating from 0.6.3.** On Quest, open **About → Check for updates** or install `MitaXR-0.6.4.apk` over your existing version. You can keep your current cache. On Steam Frame with Lepton configured, end the session and replace `~/Applications/MitaXR/apk/base.apk` with the new APK.
+
+[English instructions](https://github.com/alferiko/mitaxr-releases/blob/main/README.md) · [Download APK](https://github.com/alferiko/mitaxr-releases/releases/download/v0.6.4/MitaXR-0.6.4.apk)
+
+**SHA-256** `3ea6a9c6ef687c1b2641a7b1eb506683a2ba28e4ef01c693d8b4fc287ab796ff`
+
+---
+
 ## MitaXR 0.6.3 · Русский
 
 **Универсальный профиль OpenXR** добавлен для **Meta Quest 2, Meta Quest Pro, Meta Quest 3S** и **Valve Steam Frame через Lepton**. На других автономных шлемах OpenXR, включая **PICO 4**, приложение выбирает тот же профиль автоматически. На **Meta Quest 3** сохранены прежняя проекция и встроенные модели Touch.

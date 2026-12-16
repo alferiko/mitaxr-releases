@@ -60,6 +60,10 @@
     .details{display:grid;grid-template-columns:1fr 1fr;gap:6%;padding:38px 0 22px;border-block:1px solid #edcede}
     h2{margin:0 0 10px;font-size:21px}
     .details p,footer{font-size:15px;color:#6b526e}
+    #cache-builder{padding:32px 0;border-bottom:1px solid #edcede}
+    #cache-builder p{max-width:72ch;font-size:16px;color:#6b526e}
+    #cache-builder .links{justify-content:flex-start;gap:14px}
+    #cache-builder .download{padding:10px 18px}
     @media(max-width:720px){.hero,.details{display:flex;flex-direction:column;gap:10px}.hero{text-align:center;padding-top:0}.hero img{width:min(60vw,250px)}.links{justify-content:center}.details p{max-width:none}nav{gap:12px}header{font-size:14px}}
   </style>
 </head>
@@ -81,13 +85,23 @@
   <div class="details">
     <section>
       <h2>First launch</h2>
-      <p>Install the APK on your headset, open MitaXR and allow file access. Sign in to Steam and wait for the game files to be prepared. Then select <strong>Play MitaXR</strong>.</p>
+      <p>Install the APK and allow file access. Sign in to Steam on Quest or <a href="#cache-builder">copy the cache from your PC</a>. Once the files are ready, select <strong>Play MitaXR</strong>.</p>
     </section>
     <section>
       <h2>Updates</h2>
       <p>The launcher downloads new versions automatically. Confirm installation in the system prompt. Open <strong>About</strong> to check manually or turn automatic downloads off.</p>
     </section>
   </div>
+  <section id="cache-builder">
+    <h2>MitaXR Cache Builder</h2>
+    <p>Already have MiSide installed on your PC? Prepare the Quest cache offline using Steam build 19029065 and 5 GB of free space.</p>
+    <div class="links">
+      <a class="download" href="https://github.com/alferiko/mitaxr-releases/releases/download/cache-builder-0.6.2/MitaXR-CacheBuilder-windows-x64.zip">↓ Windows x64 · ZIP</a>
+      <a class="download" href="https://github.com/alferiko/mitaxr-releases/releases/download/cache-builder-0.6.2/MitaXR-CacheBuilder-linux-x64.tar.gz">↓ Linux x64 · TAR.GZ</a>
+      <a href="https://github.com/alferiko/mitaxr-releases/blob/main/README.md#mitaxr-cache-builder">Transfer guide</a>
+      <a href="https://github.com/alferiko/mitaxr-releases/releases/download/cache-builder-0.6.2/SHA256SUMS.txt">SHA-256</a>
+    </div>
+  </section>
 </main>
 <footer>
   <span>An unofficial community VR port of MiSide</span>

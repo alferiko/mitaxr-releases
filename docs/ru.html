@@ -60,6 +60,10 @@
     .details{display:grid;grid-template-columns:1fr 1fr;gap:6%;padding:38px 0 22px;border-block:1px solid #edcede}
     h2{margin:0 0 10px;font-size:21px}
     .details p,footer{font-size:15px;color:#6b526e}
+    #cache-builder{padding:32px 0;border-bottom:1px solid #edcede}
+    #cache-builder p{max-width:72ch;font-size:16px;color:#6b526e}
+    #cache-builder .links{justify-content:flex-start;gap:14px}
+    #cache-builder .download{padding:10px 18px}
     @media(max-width:720px){.hero,.details{display:flex;flex-direction:column;gap:10px}.hero{text-align:center;padding-top:0}.hero img{width:min(60vw,250px)}.links{justify-content:center}.details p{max-width:none}nav{gap:12px}header{font-size:14px}}
   </style>
 </head>
@@ -81,13 +85,23 @@
   <div class="details">
     <section>
       <h2>Первый запуск</h2>
-      <p>Установите APK на шлем, откройте MitaXR и разрешите доступ к файлам. Войдите в Steam и дождитесь подготовки ресурсов. Затем нажмите «Играть в MitaXR».</p>
+      <p>Установите APK и разрешите доступ к файлам. Войдите в Steam на шлеме или <a href="#cache-builder">перенесите кеш с ПК</a>. После подготовки ресурсов нажмите «Играть в MitaXR».</p>
     </section>
     <section>
       <h2>Обновления</h2>
       <p>Лаунчер скачает следующую версию автоматически. Подтвердите установку в системном окне. Ручная проверка и переключатель автозагрузки находятся в разделе «О программе».</p>
     </section>
   </div>
+  <section id="cache-builder">
+    <h2>Сборщик кеша для ПК</h2>
+    <p>Если MiSide уже установлена в Steam на компьютере, соберите кеш без повторной загрузки. Нужна сборка 19029065 и 5 ГБ свободного места.</p>
+    <div class="links">
+      <a class="download" href="https://github.com/alferiko/mitaxr-releases/releases/download/cache-builder-0.6.2/MitaXR-CacheBuilder-windows-x64.zip">↓ Windows x64 · ZIP</a>
+      <a class="download" href="https://github.com/alferiko/mitaxr-releases/releases/download/cache-builder-0.6.2/MitaXR-CacheBuilder-linux-x64.tar.gz">↓ Linux x64 · TAR.GZ</a>
+      <a href="https://github.com/alferiko/mitaxr-releases/blob/main/README.ru.md#mitaxr-cache-builder">Как перенести кеш</a>
+      <a href="https://github.com/alferiko/mitaxr-releases/releases/download/cache-builder-0.6.2/SHA256SUMS.txt">SHA-256</a>
+    </div>
+  </section>
 </main>
 <footer>
   <span>Неофициальный VR-порт MiSide от сообщества</span>

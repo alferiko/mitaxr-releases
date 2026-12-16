@@ -7,6 +7,7 @@
 <p align="center">
   <strong>Русский</strong> · <a href="README.md">English</a> ·
   <a href="https://github.com/alferiko/mitaxr-releases/releases/download/v0.6.2/MitaXR-0.6.2.apk"><strong>Скачать APK</strong></a> ·
+  <a href="#mitaxr-cache-builder">Сборщик кеша</a> ·
   <a href="https://github.com/alferiko/mitaxr-releases/releases">Релизы</a> ·
   <a href="SHA256SUMS.txt">SHA-256</a>
 </p>
@@ -24,8 +25,19 @@
 ## Установка
 
 1. Скачайте [MitaXR-0.6.2.apk](https://github.com/alferiko/mitaxr-releases/releases/download/v0.6.2/MitaXR-0.6.2.apk) и установите на шлем. Если у вас уже есть MitaXR, установите APK поверх предыдущей версии. Для ADB используйте команду `adb install -r MitaXR-0.6.2.apk`.
-2. Откройте MitaXR и разрешите доступ к файлам. При первой настройке подключитесь к интернету и войдите в аккаунт Steam, на котором куплена **MiSide**.
-3. Дождитесь загрузки, проверки и подготовки игровых файлов. Нажмите «Играть в MitaXR». В дальнейшем для игры повторно входить в Steam не потребуется.
+2. Для загрузки на Quest откройте MitaXR, разрешите доступ к файлам и войдите в аккаунт Steam, на котором куплена **MiSide**. Если игра уже установлена на ПК, можно [собрать кеш без повторного скачивания](#mitaxr-cache-builder).
+3. Дождитесь подготовки игровых файлов и нажмите «Играть в MitaXR».
+
+## MitaXR Cache Builder
+
+**[Windows x64 · ZIP](https://github.com/alferiko/mitaxr-releases/releases/download/cache-builder-0.6.2/MitaXR-CacheBuilder-windows-x64.zip)** · **[Linux x64 · TAR.GZ](https://github.com/alferiko/mitaxr-releases/releases/download/cache-builder-0.6.2/MitaXR-CacheBuilder-linux-x64.tar.gz)** · [SHA-256](https://github.com/alferiko/mitaxr-releases/releases/download/cache-builder-0.6.2/SHA256SUMS.txt)
+
+Сборщик создаёт кеш для Quest из вашей копии MiSide, установленной через Steam (сборка **19029065**). Для результата понадобится 5 ГБ свободного места. Утилита работает без интернета. Игровые файлы в комплект не входят.
+
+1. Распакуйте утилиту. В Windows запустите `MitaXR-CacheBuilder.exe`, в Linux — `./mitaxr-cache`. Сборщик найдёт игру в библиотеках Steam или попросит указать папку MiSide.
+2. После сообщения **OK** распакуйте `mitaxr.zip` на ПК. Чтобы сразу получить папку, запустите утилиту с параметром `--folder`.
+3. Закройте MitaXR и скопируйте папку `mitaxr` целиком в корень памяти Quest вместе с обоими скрытыми файлами `.tsv`. Если папка уже есть, объедините содержимое, чтобы сохранить прогресс. Проверьте путь `/sdcard/mitaxr/Data/Version.txt`.
+4. Откройте MitaXR, разрешите доступ к файлам и дождитесь подготовки сцен. Если версия игры в Steam несовместима, воспользуйтесь загрузкой на Quest.
 
 ## Релизы и обновления
 
@@ -33,7 +45,7 @@
 
 Чтобы проверить обновления вручную или отключить автозагрузку, откройте «О программе» или нажмите на номер версии. Перед установкой лаунчер проверяет размер APK, SHA-256, имя пакета, версию и сертификат подписи.
 
-Этот репозиторий предназначен только для публикации APK и документации. Исходный код приложения и игровые файлы MiSide здесь не публикуются.
+Здесь опубликованы APK, сборщик кеша и документация. Исходный код приложения и игровые файлы MiSide в комплект не входят.
 
 ## Авторы и благодарности
 
